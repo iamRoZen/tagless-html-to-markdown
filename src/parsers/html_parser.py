@@ -273,24 +273,6 @@ class HTMLParserFactory:
         # 如果指定了类型
         if parser_type and parser_type in parsers:
             return parsers[parser_type]()
-        
-        # 根据文件名自动推断
-        if filename:
-            filename_mapping = {
-                '内科学': 'internal',
-                '医学心理学': 'psychology',
-                '口腔': 'dental',
-                '统计': 'statistical',
-                '概率': 'statistical',
-                '外科学': 'surgical',
-                '眼科': 'ophthalmology',
-                '核医学': 'nuclear',
-                '超声': 'ultrasound',
-                '诊断': 'diagnostics',
-            }
-            for keyword, parser_name in filename_mapping.items():
-                if keyword in filename:
-                    return parsers[parser_name]()
-        
+                
         # 默认返回基础解析器
         return BaseHTMLParser()

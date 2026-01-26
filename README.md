@@ -13,12 +13,12 @@ pip install beautifulsoup4 pyyaml
 
 ## 使用
 
-所有命令在项目根目录 `txt2md/` 下执行。
+所有命令在项目根目录下执行。
 
 ## 工作流
 
 ```
-txt2md/
+tagless-html-to-markdown/
 ├── data/                    # 输入：待转换的HTML文件
 │   ├── 内科/
 │   ├── 外科/

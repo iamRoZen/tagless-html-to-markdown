@@ -12,10 +12,10 @@ class TitlePatterns:
             {'hierarchy': 1, 'pattern': re.compile(r'第.+章.*')},  # 章级标题
             {'hierarchy': 1, 'pattern': re.compile(r'第[一二三四五六七八九十]+章')},
 
-            {'hierarchy': 2, 'pattern': re.compile(r'.*第[一二三四五六七八九十]+节.*')},  # 节级标题
+            {'hierarchy': 1, 'pattern': re.compile(r'.*第[一二三四五六七八九十]+节.*')},  # 节级标题
 
-            {'hierarchy': 3, 'pattern': re.compile(r'^[一二三四五六七八九十]+、.*')},  # 一、二、三等
-            {'hierarchy': 3, 'pattern': re.compile(r'^附:\s')},  # 一、二、三等
+            {'hierarchy': 2, 'pattern': re.compile(r'^[一二三四五六七八九十]+、.*')},  # 一、二、三等
+            {'hierarchy': 2, 'pattern': re.compile(r'^附:\s')},  # 一、二、三等
 
             {'hierarchy': 3, 'pattern': re.compile(r'^（[一二三四五六七八九十]+）.*')},  # （一）（二）等
             {'hierarchy': 3, 'pattern': re.compile(r'^\([一二三四五六七八九十]+\).*')},  # (一)(二)等
